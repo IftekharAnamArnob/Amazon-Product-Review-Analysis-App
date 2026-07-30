@@ -57,8 +57,8 @@ Amazon Product Review Analysis App/
 ### 1. Clone the repository
 
 ``` bash
-git clone https://github.com/yourusername/amazon-review-sentiment-analysis.git
-cd amazon-review-sentiment-analysis
+git clone https://github.com/yourusername/Amazon-Product-Review-Analysis-App
+cd Amazon-Product-Review-Analysis-App
 ```
 
 ### 2. Install dependencies
