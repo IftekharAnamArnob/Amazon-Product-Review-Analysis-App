@@ -57,7 +57,7 @@ Amazon Product Review Analysis App/
 ### 1. Clone the repository
 
 ``` bash
-git clone https://github.com/yourusername/Amazon-Product-Review-Analysis-App
+git clone https://github.com/IftekharAnamArnob/Amazon-Product-Review-Analysis-App
 cd Amazon-Product-Review-Analysis-App
 ```
 
@@ -125,10 +125,10 @@ reviews.
 
 ### Classification Report
 
-  Class        Precision   Recall   F1-score
-  ---------- ----------- -------- ----------
-  Negative          0.78     0.83       0.80
-  Positive          0.95     0.93       0.94
+| Class | Precision | Recall | F1-score |
+|:------|----------:|-------:|---------:|
+| **Negative** | 0.78 | 0.83 | 0.80 |
+| **Positive** | 0.95 | 0.93 | 0.94 |
 
 ### Confusion Matrix
 
